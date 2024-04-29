@@ -1,11 +1,4 @@
-# Roadmaps & Links Úteis
-
-Sumário
-1. Dados
-2. Desenvolvimento Web
-3. Produto & Design
-
-# Dados
+# 1. Dados
 
 ## Análise de Dados
 
@@ -55,7 +48,7 @@ Visualização dos Dados:
 ### Machine Learning & IA
 
 
-# Desenvolvimento Web
+# 2. Desenvolvimento Web
 
 Git & GitHub:
 
@@ -116,7 +109,7 @@ npm
 
 
 
-# Produto & Design
+# 3. Produto & Design
 
 ## Gestão de Produto:
 
