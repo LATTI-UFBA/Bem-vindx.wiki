@@ -28,8 +28,8 @@ A LATTI conta atualmente com 4 coordenações (além da presidência). São elas
 ## Contato
 
 * e-mail: latti.ufba@gmail.com
-* linkedin: [latti.ufba](https:/www.linkedin.com/in/latti.ufba/)
-* instagram: [@latti.ufba](https:/www.instagram.com/latti.ufba/)
+* linkedin: [latti.ufba](https::www.linkedin.com/in/latti.ufba/)
+* instagram: [@latti.ufba](https:www.instagram.com/latti.ufba/)
 
 
 
