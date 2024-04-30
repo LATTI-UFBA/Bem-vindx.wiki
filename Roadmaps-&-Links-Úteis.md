@@ -1,4 +1,4 @@
-# 1. Dados
+# Dados
 
 ## Análise de Dados
 
@@ -48,9 +48,9 @@ Visualização dos Dados:
 ### Machine Learning & IA
 
 
-# 2. Desenvolvimento Web
+# Desenvolvimento Web
 
-Git & GitHub:
+### Git & GitHub
 
 
 ## Front-End
@@ -119,22 +119,25 @@ Metodologias Ágeis:
 
 ## Design
 
-Comportamento Humano:
+### Comportamento Humano
 
 
-Design Conceitual:
+### Design Conceitual
 
 
-Boas Práticas:
+### Boas Práticas
 
 
-Teorias do Design:
+### Teorias do Design
 
 
-Prototipação:
+### Prototipação
+
+Figma:
 
 
-Testes & Métricas:
+
+### Testes & Métricas
 
 
 
